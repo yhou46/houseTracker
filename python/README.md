@@ -21,7 +21,10 @@ government site metadata
 # Install required packages
 1. Install packages
     ```shell
-
+    # Keep the virtualenv in python/.venv (VS Code's interpreter setting points here).
+    # pipenv uses an existing .venv folder automatically; alternatively
+    # `export PIPENV_VENV_IN_PROJECT=1` in your shell (e.g. ~/.zshenv).
+    mkdir -p .venv
     pipenv install
     ```
 
